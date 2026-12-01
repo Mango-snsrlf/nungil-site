@@ -92,6 +92,7 @@ nav.menu a:hover{color:var(--navy)}
 .tbl thead th{background:var(--navy);color:#fff;font-weight:700}
 .tbl tbody th{background:var(--sky);color:var(--navy);width:28%}
 .tbl tr:last-child td,.tbl tr:last-child th{border-bottom:0}
+@media(max-width:520px){.tbl th,.tbl td{padding:10px 8px;font-size:13.5px;overflow-wrap:anywhere}}
 
 /* plans */
 .tabs{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:14px;padding:4px;margin-top:24px}
