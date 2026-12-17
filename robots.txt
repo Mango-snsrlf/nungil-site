@@ -1,4 +1,32 @@
 User-agent: *
 Allow: /
 
+# AI 검색·답변 서비스 크롤러도 명시적으로 허용 (2026-12-17)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
 Sitemap: https://xn--wk0b85ew1t64n.com/sitemap.xml
