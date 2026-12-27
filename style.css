@@ -45,6 +45,7 @@ nav.menu a:hover{color:var(--navy)}
 .hero .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 .hero .facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 .hero .next{margin-top:14px;font-size:14.5px;line-height:1.6;color:#d8e1f3}
+.pack{display:block;border-radius:14px;width:100%;max-width:420px;height:auto}
 .save{margin-top:14px}.save .note{margin-top:6px}
 .hero .facts span{font-size:14px;background:rgba(255,255,255,.1);padding:6px 12px;border-radius:10px}
 .phone-wrap{position:relative;justify-self:center;padding:12px 34px}
@@ -191,5 +192,5 @@ footer a{color:#fff}
 .sub-links a:hover{border-color:var(--mint)}
 @media(max-width:700px){.sub-links{grid-template-columns:repeat(2,1fr)}}
 .step-row{display:grid;grid-template-columns:220px 1fr;gap:22px;align-items:start;margin:22px 0;padding:18px;background:#fff;border:1px solid var(--line);border-radius:var(--r)}
-.step-row img{border-radius:14px;border:1px solid var(--line);width:100%}
+.step-row img{border-radius:14px;border:1px solid var(--line);width:100%;height:auto}
 @media(max-width:640px){.step-row{grid-template-columns:1fr}.step-row img{max-width:240px}}
