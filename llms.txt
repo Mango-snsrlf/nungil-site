@@ -46,7 +46,7 @@
 - [요금제 비교](https://xn--wk0b85ew1t64n.com/plans/): KT·LG 선불 요금제
 - [개통 방법](https://xn--wk0b85ew1t64n.com/guide/): 신청 화면 순서
 - [자주 묻는 질문](https://xn--wk0b85ew1t64n.com/faq/)
-- [오늘 개통](https://xn--wk0b85ew1t64n.com/today/) · [부모님 폰](https://xn--wk0b85ew1t64n.com/parents/) · [두 번째 번호](https://xn--wk0b85ew1t64n.com/second/) · [후불과 차이](https://xn--wk0b85ew1t64n.com/hubul/) · [본인인증](https://xn--wk0b85ew1t64n.com/auth/) · [요금제 변경](https://xn--wk0b85ew1t64n.com/change/)
+- [오늘 개통](https://xn--wk0b85ew1t64n.com/today/) · [부모님 폰](https://xn--wk0b85ew1t64n.com/parents/) · [두 번째 번호](https://xn--wk0b85ew1t64n.com/second/) · [통신요금이 밀렸을 때 되는 경우](https://xn--wk0b85ew1t64n.com/hubul/) · [본인인증](https://xn--wk0b85ew1t64n.com/auth/) · [요금제 변경](https://xn--wk0b85ew1t64n.com/change/)
 
 ## 링크
 - 셀프개통 신청: https://www.n-telecom.co.kr/snsrlf/view/open/selfopen_explain.aspx
