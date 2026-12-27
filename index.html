@@ -2,6 +2,12 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WNQLT5NC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="naver-site-verification" content="2a7b13c27015afbbc16da6fd9d70a69631e9ef93" /><title>눈길통신 | 선불폰 비대면 셀프개통 · 월 12,100원부터</title>
 <meta name="description" content="선불폰 본인 명의 비대면 셀프개통 안내. 편의점 유심 8,800원, 월 12,100원부터. KT·LG 선불 요금제 비교, 개통 순서, 자주 묻는 질문을 한곳에서 확인하세요.">
@@ -237,7 +243,7 @@
       <a href="/about/">눈길통신 소개</a>
     </div>
     <p>개통 여부는 본인인증 · 회선 상태 · 가입 제한에 따라 달라질 수 있어요. 요금과 조건은 바뀔 수 있으며 실제 신청 화면의 안내가 우선이에요.</p>
-    <p style="margin-top:6px">© 눈길통신</p>
+    <p style="margin-top:6px">© 눈길통신 · <a href="/privacy/">개인정보 처리방침</a></p>
   </div>
 </footer>
 
@@ -272,7 +278,7 @@ function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;
 function render(net){
   list.innerHTML=PLANS[net].map(p=>`
     <div class="plan${p.pick?" pick":""}">
-      ${p.pick?'<span class="tag">많이 찾아요</span>':""}
+      ${p.pick?'<span class="tag">눈길통신 추천</span>':""}
       <span class="net">${net==="kt"?"KT망":"LG망"}</span>
       <div class="price">월 ${p.price}<small>원</small></div>
       <div class="name">${esc(p.name)}</div>
