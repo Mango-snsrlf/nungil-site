@@ -194,3 +194,12 @@ footer a{color:#fff}
 .step-row{display:grid;grid-template-columns:220px 1fr;gap:22px;align-items:start;margin:22px 0;padding:18px;background:#fff;border:1px solid var(--line);border-radius:var(--r)}
 .step-row img{border-radius:14px;border:1px solid var(--line);width:100%;height:auto}
 @media(max-width:640px){.step-row{grid-template-columns:1fr}.step-row img{max-width:240px}}
+
+/* 지금 신청 되는지 (now.js) */
+.now,.prose .now{list-style:none;display:grid;gap:4px;margin:18px 0 0;padding:12px 14px;border-radius:14px;background:var(--mint-l);color:var(--navy);font-size:15px;line-height:1.5}
+.now li{display:flex;gap:8px;margin:0}
+.now li:before{content:"";flex:none;width:9px;height:9px;margin-top:.45em;border-radius:50%;background:#9fb0d0}
+.now b{flex:none;width:4.2em}
+.now .on:before{background:var(--mint)}.now .off:before{background:#ffa53d}
+.hero .now{background:rgba(255,255,255,.1);color:#fff}.hero .now .on:before{background:#7ef0c4}
+.hero .note{color:#d8e1f3}

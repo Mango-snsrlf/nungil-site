@@ -47,13 +47,15 @@
       <span class="badge">선불폰 본인 명의 · 온라인 셀프개통</span>
       <h1>매장 안 가고,<br>집에서 <em>선불폰</em> 개통하세요</h1>
       <p class="sub">신분증 · 간편인증 · 편의점 유심(8,800원)만 있으면 휴대폰으로 바로 신청할 수 있어요. 요금은 월 12,100원부터.</p>
+      <ul class="now" id="now" aria-label="신청 받는 시간"><li><b>새 번호</b><span>매일 08:00~21:50에 받아요</span></li><li><b>번호이동</b><span>월~토 10:00~19:50에 받아요</span></li></ul>
+      <div class="save" id="later" hidden><button class="btn btn-line" data-save>이 페이지를 카톡으로 보내 두기</button><p class="note" role="status">신청 시간이 되면 여기서 바로 이어 하세요. 지금은 유심과 신분증만 챙겨 두면 돼요.</p></div>
       <div class="cta">
         <a class="btn btn-main" href="https://www.n-telecom.co.kr/snsrlf/view/open/selfopen_explain.aspx" target="_blank" rel="noopener">셀프개통 신청하기 →</a>
         <a class="btn btn-kakao" href="https://pf.kakao.com/_bYuxiX/chat" target="_blank" rel="noopener">카톡으로 먼저 물어보기</a>
       </div>
       <p class="next">신청하면 앤텔레콤의 <b>'N플랫폼'</b> 화면이 열려요. 사기 주의 안내는 읽고 '닫기'를 누르세요.</p>
       <div class="facts">
-        <span>🛵 KT 유심은 집으로도 와요 (보통 2시간, 6,600원부터)</span><span>📱 유심 없이 LG eSIM도 돼요 (발급비 2,750원)</span><span>🧾 연체 중이어도 신청돼요 (앤텔레콤 미납 제외)</span>
+        <span>🛵 KT 유심은 집으로도 와요 (보통 2시간, 6,600원부터)</span><span>📱 유심 없이 LG eSIM도 돼요 (발급비 2,750원)</span><span>🧾 연체 중이어도 신청돼요 (앤텔레콤 미납 제외)</span><span>🔒 신분증 사진은 카톡으로 받지 않아요 (신청 화면에서 직접 인증)</span>
       </div>
     </div>
     <div class="phone-wrap">
@@ -85,7 +87,7 @@
       </div>
     </div>
     <div class="result" id="r-ok">
-      <p><b>준비 끝!</b> 아래 버튼으로 셀프개통을 시작하세요. 진행 중 막히면 그 화면을 카톡으로 보내 주세요.</p>
+      <p><b>준비 끝!</b> 아래 버튼으로 셀프개통을 시작하세요. 진행 중 막히면 그 화면을 카톡으로 보내 주세요. 이름과 번호는 가리고 보내시면 돼요.</p>
       <p class="note">누르면 'N플랫폼' 화면이 열려요. 앤텔레콤의 셀프개통 화면이 맞아요. 1단계에서 안면인증 링크를 받을 전화번호를 물어봐요.</p>
       <a class="btn btn-main" href="https://www.n-telecom.co.kr/snsrlf/view/open/selfopen_explain.aspx" target="_blank" rel="noopener">셀프개통 신청하기 →</a>
     </div>
@@ -231,7 +233,7 @@
   <div class="wrap">
     <div class="final">
       <h2>지금 바로 시작하세요</h2>
-      <p>준비물이 있다면 휴대폰으로 바로 신청할 수 있어요. 막히면 그 화면을 카톡으로 보내 주세요.</p>
+      <p>준비물이 있다면 휴대폰으로 바로 신청할 수 있어요. 막히면 그 화면을 카톡으로 보내 주세요. 이름과 번호는 가리고 보내시면 돼요.</p>
       <div class="cta">
         <a class="btn btn-main" href="https://www.n-telecom.co.kr/snsrlf/view/open/selfopen_explain.aspx" target="_blank" rel="noopener">셀프개통 신청하기 →</a>
         <a class="btn btn-kakao" href="https://pf.kakao.com/_bYuxiX/chat" target="_blank" rel="noopener">카톡 문의 (09:00~22:00)</a>
@@ -266,6 +268,7 @@
 </div>
 <div class="toast" id="toast"></div>
 <script src="/save.js" defer></script>
+<script src="/now.js" defer></script>
 
 <script>
 const SITE="https://www.n-telecom.co.kr/snsrlf/view/open/selfopen_explain.aspx";
