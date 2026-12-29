@@ -42,6 +42,11 @@
 - [눈길통신 소개](https://xn--wk0b85ew1t64n.com/about/): 어떤 곳인지, 연락처, 운영 시간
 - [KT 바로유심 셀프개통 방법](https://xn--wk0b85ew1t64n.com/kt/): 편의점에서 산 바로유심을 여는 순서, 유심번호 19자리
 - [LG 모두의유심 원칩 셀프개통 방법](https://xn--wk0b85ew1t64n.com/lg/): 파는 곳, 모델명과 일련번호, eSIM
+- [신용불량자 휴대폰 개통](https://xn--wk0b85ew1t64n.com/credit/): 본인 명의 선불폰, 되는 경우와 안 되는 경우
+- [선불폰 개통 서류와 준비물](https://xn--wk0b85ew1t64n.com/ready/): 네 가지 준비물, 서류를 떼어 가야 하는 경우
+- [eSIM 선불폰 개통](https://xn--wk0b85ew1t64n.com/esim/): LG망, 발급비 2,750원, 되는 휴대폰 보는 법
+- [KT 바로배송유심](https://xn--wk0b85ew1t64n.com/delivery/): 값, 받는 시간, 주문 순서
+- [번호이동 3개월 제한](https://xn--wk0b85ew1t64n.com/move/): 기준 날짜, 급할 때 방법
 - [유심 고르기](https://xn--wk0b85ew1t64n.com/usim/): KT 바로유심 vs LG 원칩
 - [요금제 비교](https://xn--wk0b85ew1t64n.com/plans/): KT·LG 선불 요금제
 - [개통 방법](https://xn--wk0b85ew1t64n.com/guide/): 신청 화면 순서
