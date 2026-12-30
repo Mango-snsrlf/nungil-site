@@ -205,3 +205,12 @@ footer a{color:#fff}
 .now .on:before{background:var(--mint)}.now .off:before{background:#ffa53d}
 .hero .now{background:rgba(255,255,255,.1);color:#fff}.hero .now .on:before{background:#7ef0c4}
 .hero .note{color:#d8e1f3}
+
+/* 후불 알뜰폰 안내 */
+.po-link{display:block;margin-top:14px;padding:12px 14px;border-radius:14px;border:1px solid rgba(126,240,196,.5);background:rgba(126,240,196,.12);color:#fff;font-size:15px;line-height:1.55}
+.po-link b{color:#7ef0c4}
+.po-note{margin-top:14px;padding:12px 14px;border-radius:14px;background:var(--mint-l);color:var(--navy);font-size:15px;line-height:1.6}
+.po-note[hidden]{display:none}
+.po-note a{color:#0f7a55;font-weight:700;text-decoration:underline}
+.tbl small{color:var(--sub);font-weight:400}
+@media(max-width:520px){.tabs .tab{padding-left:6px;padding-right:6px;white-space:nowrap;font-size:15px}}
