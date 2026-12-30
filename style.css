@@ -183,7 +183,9 @@ footer a{color:#fff}
 .prose h2{margin:36px 0 10px}
 .prose h3{font-size:19px;color:var(--navy);margin:22px 0 6px}
 .prose p{margin:8px 0;color:var(--ink)}
-.prose ul{padding-left:20px;margin:8px 0;display:grid;gap:4px}
+.prose ul,.prose ol{padding-left:20px;margin:8px 0;display:grid;gap:4px}
+.prose ol{padding-left:26px}
+.note a,.faq a{color:var(--navy);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .cta-box{margin:36px 0 8px;background:var(--mint-l);border-radius:20px;padding:22px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
 .cta-box b{color:var(--navy);font-size:17px}
 .cta-box .cta{display:flex;flex-wrap:wrap;gap:8px}
