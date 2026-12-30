@@ -49,6 +49,10 @@
 - [eSIM 선불폰 개통](https://xn--wk0b85ew1t64n.com/esim/): LG망 선불·후불 모두, 발급비 2,750원, 되는 휴대폰 보는 법
 - [KT 바로배송유심](https://xn--wk0b85ew1t64n.com/delivery/): 값, 받는 시간, 주문 순서
 - [앤텔레콤 셀프개통 방법](https://xn--wk0b85ew1t64n.com/ntelecom/): N플랫폼 웹과 멤버십 앱의 차이, 신청 순서, 안 되는 이유
+- [안면인증이 실패할 때](https://xn--wk0b85ew1t64n.com/face/): 앤텔레콤 신청 화면의 안정화 기간 안내, 실패해도 이어서 개통하는 방법
+- [셀프개통이 안 될 때](https://xn--wk0b85ew1t64n.com/fail/): 멈춘 화면별 이유, 다시 넣으면 풀리는 것과 이유부터 풀어야 하는 것
+- [주말 개통 시간](https://xn--wk0b85ew1t64n.com/weekend/): 토요일·일요일·공휴일 신규가입과 번호이동 시간, 주말에 유심 구하는 법
+- [유심번호 보는 곳](https://xn--wk0b85ew1t64n.com/usimno/): KT 19자리와 LG 모델명·일련번호, 휴대폰 설정에서 ICCID 보기
 - [태블릿 소유자 회원번호](https://xn--wk0b85ew1t64n.com/code/): 앱에서 묻는 판매점 번호의 뜻, 번호 없이 웹으로 신청하는 방법
 - [자급제폰 개통 방법](https://xn--wk0b85ew1t64n.com/device/): 유심 옮기기와 새 번호 열기, 유심·eSIM 고르기, 중고폰 확인
 - [번호이동과 신규가입 차이](https://xn--wk0b85ew1t64n.com/choose/): 표 비교, 맞는 상황, 잘못 골랐을 때
