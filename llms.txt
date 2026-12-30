@@ -46,6 +46,9 @@
 - [선불폰 개통 서류와 준비물](https://xn--wk0b85ew1t64n.com/ready/): 네 가지 준비물, 서류를 떼어 가야 하는 경우
 - [eSIM 선불폰 개통](https://xn--wk0b85ew1t64n.com/esim/): LG망, 발급비 2,750원, 되는 휴대폰 보는 법
 - [KT 바로배송유심](https://xn--wk0b85ew1t64n.com/delivery/): 값, 받는 시간, 주문 순서
+- [자급제폰 개통 방법](https://xn--wk0b85ew1t64n.com/device/): 유심 옮기기와 새 번호 열기, 유심·eSIM 고르기, 중고폰 확인
+- [번호이동과 신규가입 차이](https://xn--wk0b85ew1t64n.com/choose/): 표 비교, 맞는 상황, 잘못 골랐을 때
+- [내 명의 휴대폰 번호 조회](https://xn--wk0b85ew1t64n.com/mynumber/): 엠세이퍼 조회, 모르는 번호가 나왔을 때, 180일 3개
 - [가입제한서비스 해제 방법](https://xn--wk0b85ew1t64n.com/unlock/): 2026-11-20부터 기본으로 켜지는 가입제한, 푸는 곳과 시간, 푼 뒤 새 번호 신청
 - [번호이동 3개월 제한](https://xn--wk0b85ew1t64n.com/move/): 기준 날짜, 급할 때 방법
 - [유심 고르기](https://xn--wk0b85ew1t64n.com/usim/): KT 바로유심 vs LG 원칩

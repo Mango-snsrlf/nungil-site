@@ -47,7 +47,7 @@
     <div>
       <span class="badge">선불폰 본인 명의 · 온라인 셀프개통</span>
       <h1>매장 안 가고,<br>집에서 <em>선불폰</em> 개통하세요</h1>
-      <p class="sub">신분증 · 간편인증 · 편의점 유심(8,800원)만 있으면 휴대폰으로 바로 신청할 수 있어요. 요금은 월 12,100원부터.</p>
+      <p class="sub">신분증과 간편인증만 있으면 휴대폰으로 바로 신청할 수 있어요. eSIM이 되는 휴대폰이면 유심을 사러 나가지 않아도 돼요. 요금은 월 12,100원부터.</p>
       <ul class="now" id="now" aria-label="신청 받는 시간"><li><b>새 번호</b><span>매일 08:00~21:50에 받아요</span></li><li><b>번호이동</b><span>월~토 10:00~19:50에 받아요</span></li></ul>
       <div class="save" id="later" hidden><button class="btn btn-line" data-save>이 페이지를 카톡으로 보내 두기</button><p class="note" role="status">신청 시간이 되면 여기서 바로 이어 하세요. 지금은 유심과 신분증만 챙겨 두면 돼요.</p></div>
       <div class="cta">
@@ -56,7 +56,7 @@
       </div>
       <p class="next">신청하면 앤텔레콤의 <b>'N플랫폼'</b> 화면이 열려요. 사기 주의 안내는 읽고 '닫기'를 누르세요.</p>
       <div class="facts">
-        <span>🛵 KT 유심은 집으로도 와요 (보통 2시간, 6,600원부터)</span><span>📱 유심 없이 LG eSIM도 돼요 (발급비 2,750원)</span><span>🧾 연체 중이어도 신청돼요 (앤텔레콤 미납 제외)</span><span>🔒 신분증 사진은 카톡으로 받지 않아요 (신청 화면에서 직접 인증)</span>
+        <span>📱 eSIM 되는 휴대폰이면 유심 없이 LG로 (발급비 2,750원)</span><span>🛵 KT 유심은 집으로도 와요 (보통 2시간, 6,600원부터)</span><span>🧾 연체 중이어도 신청돼요 (앤텔레콤 미납 제외)</span><span>🔒 신분증 사진은 카톡으로 받지 않아요 (신청 화면에서 직접 인증)</span>
       </div>
     </div>
     <div class="phone-wrap">
@@ -71,11 +71,11 @@
   <div class="check" id="check" aria-live="polite">
     <div id="q1">
       <span class="step">1 / 2 · 30초 확인</span>
-      <h3>개통할 유심, 준비되셨나요?</h3>
-      <p class="note">KT 바로유심 또는 LG 모두의유심 원칩이 필요해요.</p>
+      <h3>개통할 유심이 있나요?</h3>
+      <p class="note">없어도 괜찮아요. 휴대폰에 따라 유심 없이도 돼요.</p>
       <div class="choices">
-        <button class="choice" data-go="q2"><b>네, 있어요</b><small>다음으로 간편인증을 확인할게요</small></button>
-        <button class="choice" data-go="r-usim"><b>아직 없어요</b><small>어떤 유심을 살지 알려 드려요</small></button>
+        <button class="choice" data-go="q2"><b>네, 있어요</b><small>KT 바로유심이나 LG 모두의유심 원칩</small></button>
+        <button class="choice" data-go="q-esim"><b>아직 없어요</b><small>유심 없이 되는지부터 볼게요</small></button>
       </div>
     </div>
     <div id="q2" hidden>
@@ -86,6 +86,21 @@
         <button class="choice" data-go="r-ok"><b>네, 돼요</b><small>바로 신청할 수 있어요</small></button>
         <button class="choice" data-go="r-ask"><b>잘 모르겠어요</b><small>카톡으로 먼저 확인해요</small></button>
       </div>
+    </div>
+    <div id="q-esim" hidden>
+      <span class="step">2 / 2</span>
+      <h3>휴대폰에 EID가 보이나요?</h3>
+      <p class="note">전화 키패드에 <b>*#06#</b>을 눌러 보세요. 숫자 여러 줄 가운데 <b>EID</b>라고 적힌 줄을 찾으면 돼요.</p>
+      <div class="choices">
+        <button class="choice" data-go="r-esim"><b>네, 보여요</b><small>유심 없이 신청할 수 있어요</small></button>
+        <button class="choice" data-go="r-usim"><b>안 보여요</b><small>유심 받는 방법을 알려 드려요</small></button>
+      </div>
+    </div>
+    <div class="result" id="r-esim">
+      <p><b>유심 없이 신청할 수 있어요.</b> 신청 화면에서 <b>LG 개통하기</b>를 누르고, 유심을 고르는 칸에서 <b>eSIM</b>을 고르세요. 발급비 2,750원에 기본1 요금 12,100원을 더해 첫 달에 14,850원이에요.</p>
+      <p class="note">신분증, 간편인증 앱, 문자 받을 번호를 옆에 두고 와이파이가 되는 곳에서 시작하세요.</p>
+      <a class="btn btn-main" href="https://www.n-telecom.co.kr/snsrlf/view/open/selfopen_explain.aspx" target="_blank" rel="noopener">eSIM으로 신청하기 →</a>
+      <a class="btn btn-line" href="/esim/" style="margin-top:10px">순서 먼저 보기</a>
     </div>
     <div class="result" id="r-ok">
       <p><b>준비 끝!</b> 아래 버튼으로 셀프개통을 시작하세요. 진행 중 막히면 그 화면을 카톡으로 보내 주세요. 이름과 번호는 가리고 보내시면 돼요.</p>
@@ -98,7 +113,6 @@
       <p style="margin-top:20px"><b>나가기 어렵다면 집에서 받으세요.</b> KT 유심은 보통 2시간 안에 퀵으로 와요. 일반 6,600원, 교통카드 되는 유심 8,800원이고 배송비는 따로 없어요.</p>
       <a class="btn btn-line" href="https://www.n-telecom.co.kr/snsrlf/view/buyusim/buyusim_step1.aspx" target="_blank" rel="noopener">집으로 KT 유심 받기 →</a>
       <p class="note" style="margin-top:8px">주문은 09:00~22:00에 받아요. 주소를 넣으면 되는 지역인지 나와요. 화면이 뜨는 데 조금 걸려요.</p>
-      <p class="note">배송이 안 되는 곳이라면 LG eSIM도 있어요. 발급비는 2,750원이고, 전화 키패드에 *#06#을 눌러 EID가 보이면 eSIM이 되는 휴대폰이에요.</p>
       <div class="save"><button class="btn btn-line" data-save>이 페이지를 카톡으로 보내 두기</button><p class="note" role="status">유심이 준비되면 여기로 바로 돌아올 수 있어요.</p></div>
     </div>
     <div class="result" id="r-ask">
@@ -110,10 +124,23 @@
   <div class="trust">
     <div><b>0원</b><span>약정 · 기기 할부</span></div>
     <div><b>비대면</b><span>매장 방문 없이 신청</span></div>
-    <div><b>8,800원</b><span>편의점 유심</span></div>
+    <div><b>2,750원부터</b><span>eSIM · 유심</span></div>
     <div><b>09~22시</b><span>카톡 문의</span></div>
   </div>
 </div>
+
+<section id="safe">
+  <div class="wrap">
+    <span class="eyebrow">처음이라 걱정된다면</span>
+    <h2>맞는 곳인지 이렇게 확인하세요</h2>
+    <div class="grid3" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+      <div class="card"><h3>초록색 '눈길통신' 표시</h3><p>신청 화면은 앤텔레콤이 운영해요. 오른쪽 위에 초록색 '눈길통신'이 보이면 맞는 화면이에요.</p><img src="/img/badge.webp" alt="앤텔레콤 신청 화면 오른쪽 위에 보이는 초록색 눈길통신 표시" width="488" height="75" loading="lazy" style="width:100%;height:auto;margin-top:12px;border:1px solid var(--line);border-radius:10px"></div>
+      <div class="card"><h3>신분증은 신청 화면에서만</h3><p>신분증 사진, 비밀번호, 인증번호를 카톡으로 받지 않아요. 보내 달라는 말을 들었다면 보내지 마세요.</p></div>
+      <div class="card"><h3>요금은 앤텔레콤 앱에서</h3><p>쓸 만큼 미리 충전하는 방식이라 나중에 청구서가 오지 않아요. 약정이 없어서 그만둘 때 위약금도 없어요.</p></div>
+      <div class="card"><h3>카카오톡 공식채널</h3><p>채널 이름 옆에 파란 체크가 붙어 있어요. 막히는 화면을 보내면 매일 09:00~22:00에 답해 드려요.</p></div>
+    </div>
+  </div>
+</section>
 
 <section id="ready">
   <div class="wrap">
@@ -122,7 +149,7 @@
     <div class="grid3" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
       <div class="card"><div class="num">1</div><h3>본인 명의 신분증</h3><p>안면인증 단계에서 신분증과 얼굴을 함께 확인해요.</p></div>
       <div class="card"><div class="num">2</div><h3>간편인증</h3><p>카카오 · 토스 · PASS · 국민 · 신한 중 하나로 본인인증을 해요.</p></div>
-      <div class="card"><div class="num">3</div><h3>선불 유심</h3><p>편의점 8,800원. 집으로 받을 수도 있어요. 신청할 통신망(KT/LG)과 같은 유심이어야 해요.</p></div>
+      <div class="card"><div class="num">3</div><h3>선불 유심</h3><p>편의점 8,800원. 집으로 받을 수도 있어요. eSIM이 되는 휴대폰이면 LG는 유심이 없어도 돼요. 신청할 통신망(KT/LG)과 같은 유심이어야 해요.</p></div>
       <div class="card"><div class="num">4</div><h3>문자 받을 전화번호</h3><p>1단계에서 안면인증 링크를 문자로 받아요. PASS 앱이 있는 휴대폰이면 QR로도 돼요. 둘 다 어렵다면 카톡으로 먼저 물어보세요.</p></div>
     </div>
   </div>
@@ -209,7 +236,7 @@
       <div class="card sit"><span class="ico">⏰</span><h3>오늘 안에 번호가 필요해요</h3><p>편의점 유심 하나와 신분증 · 간편인증으로 매장 방문 없이 신청하는 순서.</p><a href="/today/">자세히 보기 →</a></div>
       <div class="card sit"><span class="ico">⚠️</span><h3>요금제 바꾸기 전에</h3><p>선불396 · 선불459는 바꾸면 되돌리기 어려운 조건이 있어요. 먼저 확인하세요.</p><a href="/change/">자세히 보기 →</a></div>
     </div>
-    <div class="sub-links"><a href="/unlock/">가입제한 풀기</a><a href="/credit/">신용불량자 개통</a><a href="/ready/">준비물과 서류</a><a href="/esim/">eSIM으로 열기</a><a href="/delivery/">유심 퀵배송</a><a href="/move/">번호이동 3개월</a><a href="/kt/">KT 바로유심</a><a href="/lg/">LG 원칩</a><a href="/ask/">질문 모음</a></div>
+    <div class="sub-links"><a href="/unlock/">가입제한 풀기</a><a href="/credit/">신용불량자 개통</a><a href="/ready/">준비물과 서류</a><a href="/esim/">eSIM으로 열기</a><a href="/delivery/">유심 퀵배송</a><a href="/move/">번호이동 3개월</a><a href="/device/">자급제폰 개통</a><a href="/choose/">번호이동·신규가입 차이</a><a href="/mynumber/">내 명의 번호 조회</a><a href="/kt/">KT 바로유심</a><a href="/lg/">LG 원칩</a><a href="/ask/">질문 모음</a></div>
   </div>
 </section>
 
@@ -328,10 +355,9 @@ list.addEventListener("click",async e=>{
 const check=document.getElementById("check"),resetBtn=document.getElementById("reset");
 check.addEventListener("click",e=>{
   const c=e.target.closest(".choice");if(!c)return;
-  const go=c.dataset.go;
-  document.getElementById("q1").hidden=true;document.getElementById("q2").hidden=true;
-  if(go==="q2"){document.getElementById("q2").hidden=false;}
-  else{document.getElementById(go).classList.add("show");}
+  const next=document.getElementById(c.dataset.go);
+  check.querySelectorAll("[id^=q]").forEach(q=>{q.hidden=true;});
+  if(next.id[0]==="q")next.hidden=false;else next.classList.add("show");
   resetBtn.hidden=false;
 });
 // scroll reveal (content stays visible if unsupported)
@@ -341,7 +367,7 @@ if("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: red
 }
 resetBtn.addEventListener("click",()=>{
   document.querySelectorAll(".result").forEach(r=>r.classList.remove("show"));
-  document.getElementById("q2").hidden=true;document.getElementById("q1").hidden=false;resetBtn.hidden=true;
+  check.querySelectorAll("[id^=q]").forEach(q=>{q.hidden=q.id!=="q1";});resetBtn.hidden=true;
 });
 </script>
 <script type="application/ld+json">
